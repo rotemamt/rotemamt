@@ -1,10 +1,6 @@
 # Rotem Amit
 
-I like taking small annoyances from my own life and turning them into things that work. Apartment hunting became a bot that watches listings for me, and tracking my nutrition became an iPhone app in Hebrew.
-
-I build with AI coding tools, with an IT and DevOps background behind me.
-
-Away from the code: streetwear and good fragrances.
+I like creating tools that make my day-to-day easier, like a bot for apartment hunting and a nutrition app that supports my training goals. I share my projects here, built with AI coding tools on top of an IT and DevOps background :)
 
 ## Selected projects
 - [Apartment Bot](https://github.com/rotemamt/apartment-bot): rental listing monitoring with Telegram alerts (Python, Docker). Personal, built with AI coding tools
