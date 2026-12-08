@@ -1,4 +1,4 @@
-# Hey, I'm Rotem
+# Rotem Amit
 
 I like taking small annoyances from my own life and turning them into things that work. Apartment hunting became a bot that watches listings for me, and tracking my nutrition became an iPhone app in Hebrew.
 
