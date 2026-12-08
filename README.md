@@ -1,6 +1,10 @@
-# Rotem Amit
+# Hey, I'm Rotem
 
-IT specialist moving into QA and AI automation. Background: IDF Mamram unit, IT in financial services, and a 1,000-hour DevOps program.
+I like taking small annoyances from my own life and turning them into things that work. Apartment hunting became a bot that watches listings for me, and tracking my nutrition became an iPhone app in Hebrew.
+
+I build with AI coding tools, with an IT and DevOps background behind me.
+
+Away from the code: streetwear and good fragrances.
 
 ## Selected projects
 - [Apartment Bot](https://github.com/rotemamt/apartment-bot): rental listing monitoring with Telegram alerts (Python, Docker). Personal, built with AI coding tools
