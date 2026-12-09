@@ -1,6 +1,6 @@
 # Rotem Amit
 
-I like creating tools that make my day-to-day easier, like a bot for apartment hunting and a nutrition app that supports my training goals. I share my projects here, built with AI coding tools on top of an IT and DevOps background :)
+I like creating tools that make my day-to-day easier, like a bot for apartment hunting and a nutrition app that supports my training goals. I also built a baby tracker for my brother and his wife's newborn. I share my projects here, built with AI coding tools on top of an IT and DevOps background :)
 
 ## Selected projects
 - [Apartment Bot](https://github.com/rotemamt/apartment-bot): rental listing monitoring with Telegram alerts (Python, Docker). Personal, built with AI coding tools
